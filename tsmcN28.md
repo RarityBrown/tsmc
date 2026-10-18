@@ -12,6 +12,8 @@
 | rf_lvt_nw                  | triode                        | 0.44fF | ?0.18fF? | ?0.19fF? |
 | lvt_mac / rf_lvt_nw (why?) | turn off (VD=1/0, VG=VS=VB=0) | 0.19fF | 0.09fF   | 0.08fF   |
 
+pre-sim `lvsIgnore` cap for `mac` - 1 finger, width 500nm - 0.1fF for cgs cgd cds
+
 ```mermaid
 xychart
     title "gm v.s. vgs @ vds=0.1, 0.2, 0.3, 0.5 and 1V; nch_lvt_mac 500n / 30n"
